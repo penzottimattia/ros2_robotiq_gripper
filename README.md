@@ -1,11 +1,11 @@
-<mark>
-**📌 In this fork** — branch `humble`<br>
-**Useful for:** running a Robotiq gripper (2f-85 / 2f-140) on **ROS 2 Humble** with a driver that does not stall the controller manager at startup/shutdown.<br>
-**Problems solved:**<br>
-• Ported the driver to the Humble `hardware_interface` API (`on_init(const HardwareInfo&)`)<br>
-• Gripper **activation and deactivation now run asynchronously in the background communication thread** (atomic cmd/response flags, with a timeout and a safe fallback), so `on_activate`/`on_deactivate` no longer block the lifecycle thread waiting on the serial link<br>
-• Wired up the gripper speed (`set_speed`), fixed the closed position and the activation handling
-</mark>
+> **📌 In this fork** — branch `humble`
+>
+> <mark>**Useful for:** running a Robotiq gripper (2f-85 / 2f-140) on **ROS 2 Humble** with a driver that does not stall the controller manager at startup/shutdown.</mark>
+>
+> <mark>**Problems solved:**</mark>
+> - <mark>Ported the driver to the Humble `hardware_interface` API (`on_init(const HardwareInfo&)`).</mark>
+> - <mark>Gripper **activation and deactivation now run asynchronously in the background communication thread** (atomic cmd/response flags, with a timeout and a safe fallback), so `on_activate`/`on_deactivate` no longer block the lifecycle thread waiting on the serial link.</mark>
+> - <mark>Wired up the gripper speed (`set_speed`), fixed the closed position and the activation handling.</mark>
 
 
 # ros2_robotiq_gripper
